@@ -155,7 +155,7 @@
 
     # local_settings.py
     - name: Copy NetBox local_settings.py into shared (ignore if it doesn't exist)
-      ansible.builtin.copy:
+      ansible.builtin.template:
         src: "{{ netbox_local_settings_file }}"
         dest: "{{ netbox_shared_path }}/local_settings.py"
         owner: "{{ netbox_user }}"

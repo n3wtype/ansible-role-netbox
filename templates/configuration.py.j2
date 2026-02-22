@@ -106,7 +106,7 @@ METRICS_ENABLED = True
 {%      elif value is string or value is number %}
 {{ setting }} = {{ value | to_nice_json }}
 {%      else %}
-{{ setting }} = json.loads(r'''{{ value | to_json }}''')
+{{ setting }} = json.loads(r'''{{ value | to_nice_json }}''')
 {%      endif %}
 {% endfor %}
 
